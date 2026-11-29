@@ -78,7 +78,7 @@ const projects = [
     "Vercel",
   ],
   year: "2026",
-  website: "https://payroll-os-red.vercel.app",
+  website: "https://payroll-os.com/",
   github: "https://github.com/ogbry/payroll-os",
   type: "Freelance",
 },
